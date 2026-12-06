@@ -1,6 +1,6 @@
-# 23.11.2026_ELT-Pipeline_BI_Data_Product
+# 30.12.2026_ELT-Pipeline_BI_Data_Product
 
-> **Академический лабораторный практикум кафедры Data Management НГУЭУ**  
+> **Практикум кафедры Прикладной информатики НГУЭУ**  
 > **Лаборатория:** nsuemdm-lab  
 > **Дисциплина:** Интеллектуальные хранилища данных / Data Engineering  
 > **Тема:** BI-интеграция, витрины данных и создание сквозного Data Product (BI Dashboarding, Semantic Layer & End-to-End Data Product)
